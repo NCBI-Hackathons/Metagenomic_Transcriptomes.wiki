@@ -15,3 +15,14 @@ Community and functional profiling of the same cohort.
 + RNA-seq: [GSE57945](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57945)
 + 16S: [PRJNA237362](http://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA237362) and [PRJNA205152](http://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA205152)
 
+## Citations
+
+#### COG Database:
+
+Galperin MY, Makarova KS, Wolf YI, Koonin EV.
+
+Expanded microbial genome coverage and improved protein family
+annotation in the COG database.
+
+Nucleic Acids Res. 43, D261-D269, 2015
+<http://www.ncbi.nlm.nih.gov/pubmed/25428365>
